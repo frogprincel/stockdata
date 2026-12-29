@@ -1,6 +1,6 @@
 # stockdata
 
-Kronos 模型权重分发仓库（WebUI 首次运行自动下载，无需 PAT）。
+模型权重分发仓库（WebUI 首次运行自动下载，无需 PAT）。
 
 - Release tag: `kronos-weights-v1.0.2`
 - 资产: `kronos-weights-v1.0.2.zip`、`SHA256SUMS.txt`
