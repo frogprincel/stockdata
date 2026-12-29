@@ -1,9 +1,8 @@
 # stockdata
 
-Kronos 模型权重分发仓库（WebUI 首次运行自动下载）。
+Kronos 模型权重分发仓库（WebUI 首次运行自动下载，无需 PAT）。
 
-- Release tag: 
-- 资产: 、
-- 安装路径: 
-- 匿名下载，无需 PAT：本地权重已完整，无需重复下载
-下一步：python -m webui.server --host 127.0.0.1 --port 8765
+- Release tag: `kronos-weights-v1.0.2`
+- 资产: `kronos-weights-v1.0.2.zip`、`SHA256SUMS.txt`
+- 安装路径: `data/models/kronos/`
+- 手动下载: `python scripts/download_kronos_weights.py`
